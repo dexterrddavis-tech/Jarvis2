@@ -17,7 +17,7 @@ jobs:
           gradle-version: '8.7'
       - name: Unzip project and add speech model
         run: |
-          unzip -q JarvisQuest.zip
+          unzip -q JarvisQuest*.zip
           curl -fL -o model.zip https://alphacephei.com/vosk/models/vosk-model-small-en-us-0.15.zip
           unzip -q model.zip
           cp -r vosk-model-small-en-us-0.15/. JarvisQuest/app/src/main/assets/model-en-us/
